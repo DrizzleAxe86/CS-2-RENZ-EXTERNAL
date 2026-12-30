@@ -1,4 +1,4 @@
-<img src="">
+<img src="https://i.imgur.com/T9YUpLR.png">
 
 <p align="center">
   <a href="https://rebrand.ly/val-menu">
@@ -6,10 +6,20 @@
   <img src="https://img.shields.io/badge/PLATFORM-WINDOWS-C084FC?style=for-the-badge&labelColor=10131A" alt="Windows">
 
 
-<p align="center">
-  <img src="renz-feature-preview.gif" width="100%">
-</p>
 
+## ⚙️ FPS BOOSTER
+
+<img src="https://i.imgur.com/vq6dYRo.png">
+
+## 💎 RAGE MODE
+<img src="https://i.imgur.com/ELYigUM.png">
+
+## 🔒 LEGIT MODE
+<img src="https://i.imgur.com/RnMPEYD.png">
+
+## 🛠️ SKINCHANGER
+
+<img src="https://i.imgur.com/QUM1IMZ.jpeg">
 
   ## ⚡ COMBAT SYSTEM
 
